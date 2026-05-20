@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🧠 Hybrid Brain Tumor Detection System (YOLO + U-Net)
 
 This enhanced version combines **YOLO v9 for detection** with **U-Net for precise segmentation**, providing the best of both worlds: fast detection and accurate pixel-level segmentation.
@@ -371,3 +372,6 @@ Start with the hybrid GUI application and experience the enhanced capabilities o
 ```bash
 python gui_hybrid.py
 ```
+=======
+# BrainVision
+>>>>>>> 63acdcfe03469d1254b4c0f8543b3b4c101cdc5b
